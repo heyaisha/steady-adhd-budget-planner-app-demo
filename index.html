@@ -364,7 +364,7 @@ header.top{flex-wrap:wrap}
 @media(max-width:640px){.demo-tag{display:none}}
 .lk-back{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(20,18,28,.45);backdrop-filter:blur(6px)}
 .lk{position:relative;width:100%;max-width:460px;max-height:100%;overflow:auto;background:var(--surface);color:var(--text);border-radius:28px;padding:32px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
-.lk-x{position:absolute;top:16px;right:16px;width:40px;height:40px;border:0;border-radius:50%;background:var(--surface2);color:var(--text);font-size:1.4rem;cursor:pointer}
+.lk-x{position:absolute;top:32px;right:32px;display:flex;align-items:center;justify-content:center;padding:0;width:40px;height:40px;border:0;border-radius:50%;background:var(--surface2);color:var(--text);font-size:1.4rem;cursor:pointer}
 .lk-ico{width:56px;height:56px;border-radius:18px;background:var(--accent2);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.7rem;font-weight:800}
 .lk-kick{margin:22px 0 8px;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 .lk h2{font-size:1.8rem;line-height:1.2;margin:0 0 12px}.lk-txt{color:var(--muted);line-height:1.6}
@@ -1104,12 +1104,12 @@ function vSettings(){
 }
 
 /* ---------- demo mode (view only) ---------- */
-var ETSY_URL=''; /* <-- Etsy listing link yahan paste karein */
+var ETSY_URL='https://novellebyaisha.etsy.com/listing/4647894171'; /* <-- Etsy listing link yahan paste karein */
 function save(){}
 var lock=document.createElement('div');lock.id='lock';document.body.appendChild(lock);
 function popup(welcome){
   closeMenu();
-  lock.innerHTML='<div class="lk-back"><div class="lk" role="dialog" aria-modal="true" aria-label="Demo preview"><button type="button" class="lk-x" data-x aria-label="Close">×</button><div class="lk-ico">S</div><p class="lk-kick">Steady preview</p><h2>'+(welcome?'Take a quiet look around.':'This one is in the full app.')+'</h2><p class="lk-txt">'+(welcome?'Browse every page, switch themes and try Focus mode. All data shown is fictional.':'Adding and editing are switched off in this preview. You can still visit all 12 pages, change the theme and use Focus mode.')+'</p><div class="lk-row"><button type="button" class="btn" data-buy>Get Full Version ↗</button><button type="button" class="btn ghost" data-x>Continue exploring</button></div></div></div>';
+  lock.innerHTML='<div class="lk-back"><div class="lk" role="dialog" aria-modal="true" aria-label="Demo preview"><button type="button" class="lk-x" data-x aria-label="Close"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="lk-ico">S</div><p class="lk-kick">Steady preview</p><h2>'+(welcome?'Take a quiet look around.':'This one is in the full app.')+'</h2><p class="lk-txt">'+(welcome?'Browse every page, switch themes and try Focus mode. All data shown is fictional.':'Adding and editing are switched off in this preview. You can still visit all 12 pages, change the theme and use Focus mode.')+'</p><div class="lk-row"><button type="button" class="btn" data-buy>Get Full Version ↗</button><button type="button" class="btn ghost" data-x>Continue exploring</button></div></div></div>';
 }
 function buy(){if(ETSY_URL)window.open(ETSY_URL,'_blank','noopener');else toast('Etsy listing link coming soon')}
 function dayView(ds){
